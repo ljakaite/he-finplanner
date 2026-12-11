@@ -827,7 +827,8 @@ def _board_pack_pdf(institution: str, results: dict, states: list,
     WHITE = (255, 255, 255)
     BLACK = (26, 26, 26)
     inst  = institution.strip() or "Institution not specified"
-    today = datetime.date.today().strftime("%-d %B %Y")
+    _d    = datetime.date.today()
+    today = f"{_d.day} {_d:%B %Y}"
     W     = 180  # usable page width mm
 
     def _fig_png(fig, w_mm):

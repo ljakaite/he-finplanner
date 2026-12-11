@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "HE-FinPlanner: an open-source belief-updating simulator for university enrolment and financial planning"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/ljakaite/he-finplanner"
+authors:
+  - family-names: Jakaite
+    given-names: Livija
+    orcid: "https://orcid.org/0000-0002-4946-5920"
+    affiliation: "University of Bedfordshire"
+  - family-names: Schetinin
+    given-names: Vitaly
+    orcid: "https://orcid.org/0000-0003-1826-0153"
+    affiliation: "University of Bedfordshire"
+  - family-names: Conrad
+    given-names: Marc
+    affiliation: "University of Bedfordshire"

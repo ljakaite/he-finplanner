@@ -4,8 +4,7 @@ Interactive prototype for the framework described in:
 
 > Schetinin, V. (2026). *Enrollment Management under Deep Uncertainty:
 > An Entropy-Indexed POMDP Framework for UK Higher Education Finance.*
-> Socio-Economic Planning Sciences (under review).
-> SSRN preprint: https://doi.org/10.2139/ssrn.6308238
+> SSRN preprint: https://doi.org/10.2139/ssrn.6815243
 
 ---
 
@@ -157,8 +156,8 @@ so the fallback is never triggered in a deployed app that commits the cache.
   author  = {Schetinin, Vitaly},
   title   = {Enrollment Management under Deep Uncertainty:
              An Entropy-Indexed POMDP Framework for UK Higher Education Finance},
-  journal = {Socio-Economic Planning Sciences},
+  journal = {},
   year    = {2026},
-  note    = {Under review. SSRN preprint doi:10.2139/ssrn.6308238}
+  note    = {SSRN preprint: https://doi.org/10.2139/ssrn.6815243}
 }
 ```
